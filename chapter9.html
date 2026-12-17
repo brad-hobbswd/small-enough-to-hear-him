@@ -820,7 +820,7 @@ Next Chapter →
 
 <div id="seh-shared-footer"></div>
 <script>
-fetch("footer.html?v=support-v1")
+fetch("footer.html?v=support-v2")
   .then(function(response){if(!response.ok)throw new Error("Footer could not be loaded");return response.text();})
   .then(function(markup){document.getElementById("seh-shared-footer").innerHTML=markup;})
   .catch(function(){});
