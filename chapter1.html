@@ -795,45 +795,13 @@ Next Chapter →
 
 </section>
 
-<footer class="site-footer">
-
-<div class="footer-inner">
-
-<div class="footer-brand">
-
-<h2>
-Small Enough to Hear Him
-</h2>
-
-<p>
-Walking quietly with Jesus.
-</p>
-
-</div>
-
-<div class="footer-links">
-
-<a href="index.html">Home</a>
-<a href="contents.html">Contents</a>
-<a href="preface.html">Preface</a>
-
-</div>
-
-<div class="footer-copy">
-
-<p>
-No big name. Just a willing vessel.
-</p>
-
-<span>
-© Bradley Hobbs
-</span>
-
-</div>
-
-</div>
-
-</footer>
+<div id="seh-shared-footer"></div>
+<script>
+fetch("footer.html?v=support-v1")
+  .then(function(response){if(!response.ok)throw new Error("Footer could not be loaded");return response.text();})
+  .then(function(markup){document.getElementById("seh-shared-footer").innerHTML=markup;})
+  .catch(function(){});
+</script>
 
 </body>
 </html>

@@ -1,196 +1,45 @@
-<footer class="site-footer">
-
-<div class="footer-inner">
-
-<div class="footer-brand">
-
-<h2>
-Small Enough to Hear Him
-</h2>
-
-<p>
-No big name. Just a willing vessel.
-</p>
-
-</div>
-
-<div class="footer-links">
-
-<a href="index.html">Home</a>
-<a href="contents.html">Contents</a>
-<a href="about.html">About</a>
-<a href="preface.html">Preface</a>
-
-</div>
-
-<div class="footer-note">
-
-<p>
-Still small enough to hear Him.
-</p>
-
-<span>
-© Bradley Hobbs
-</span>
-
-</div>
-
-</div>
-
+<footer class="seh-site-footer">
+  <div class="seh-footer-inner">
+    <section class="seh-footer-brand" aria-label="About this book">
+      <h2>Small Enough to Hear Him</h2>
+      <p>No big name. Just a willing vessel.</p>
+    </section>
+    <nav class="seh-footer-explore" aria-label="Footer navigation">
+      <h3>Explore</h3>
+      <a href="index.html">Home</a>
+      <a href="contents.html">Contents</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <section class="seh-footer-support" aria-label="Support and permissions">
+      <h3>Support &amp; Permissions</h3>
+      <p>These writings are free to read. Your support helps make future writing possible. For permissions, please use the Contact page.</p>
+      <div class="seh-footer-actions">
+        <a href="https://cash.app/$brad1gabe" target="_blank" rel="noopener noreferrer">Cash App</a>
+        <a href="https://paypal.me/brad1god" target="_blank" rel="noopener noreferrer">PayPal</a>
+      </div>
+    </section>
+  </div>
+  <div class="seh-footer-bottom">
+    <span>© <span id="seh-footer-year"></span> Bradley Hobbs. All rights reserved.</span>
+    <span>Still small enough to hear Him.</span>
+  </div>
 </footer>
-
 <style>
-
-.site-footer{
-
-margin-top:80px;
-
-padding:38px 7% 30px;
-
-background:
-linear-gradient(
-180deg,
-#d9c2a0 0%,
-#caa173 100%
-);
-
-border-top:
-1px solid rgba(94,67,48,.14);
-
-}
-
-.footer-inner{
-
-max-width:1300px;
-
-margin:auto;
-
-display:flex;
-
-align-items:center;
-justify-content:space-between;
-
-gap:30px;
-
-flex-wrap:wrap;
-
-}
-
-.footer-brand h2{
-
-font-family:'Cormorant Garamond',serif;
-
-font-size:2rem;
-
-font-weight:700;
-
-color:#2f2219;
-
-margin-bottom:4px;
-
-line-height:1;
-
-}
-
-.footer-brand p{
-
-font-size:.95rem;
-
-color:#5f4935;
-
-}
-
-.footer-links{
-
-display:flex;
-
-align-items:center;
-gap:18px;
-
-flex-wrap:wrap;
-
-}
-
-.footer-links a{
-
-text-decoration:none;
-
-font-size:.92rem;
-
-font-weight:600;
-
-color:#3f2d20;
-
-padding:10px 16px;
-
-border-radius:999px;
-
-background:
-rgba(255,248,239,.45);
-
-transition:.3s ease;
-
-}
-
-.footer-links a:hover{
-
-background:
-rgba(255,248,239,.8);
-
-transform:translateY(-2px);
-
-}
-
-.footer-note{
-
-text-align:right;
-
-}
-
-.footer-note p{
-
-font-size:.95rem;
-
-font-style:italic;
-
-color:#4f3929;
-
-margin-bottom:4px;
-
-}
-
-.footer-note span{
-
-font-size:.82rem;
-
-letter-spacing:1px;
-
-text-transform:uppercase;
-
-color:#74553b;
-
-}
-
-/* MOBILE */
-
-@media(max-width:900px){
-
-.footer-inner{
-
-flex-direction:column;
-
-align-items:flex-start;
-
-gap:24px;
-
-}
-
-.footer-note{
-
-text-align:left;
-
-}
-
-}
-
+.seh-site-footer{margin-top:34px;padding:34px clamp(20px,6vw,76px) 18px;background:linear-gradient(135deg,#f4eadb 0%,#ead7b7 55%,#e0c498 100%);border-top:1px solid rgba(94,67,48,.18);color:#36261c;font-family:'Inter',Arial,sans-serif}
+.seh-footer-inner{max-width:1200px;margin:0 auto 24px;display:grid;grid-template-columns:1.1fr .65fr 1.25fr;gap:34px;align-items:start}
+.seh-footer-brand h2{margin:0 0 8px;font:700 1.65rem/1.05 'Cormorant Garamond',Georgia,serif;color:#5e4330}
+.seh-footer-brand p,.seh-footer-support p{margin:0;color:#5f5145;font-size:.88rem;line-height:1.65}
+.seh-footer-inner h3{margin:2px 0 10px;color:#795535;font:600 .68rem/1.4 'Inter',Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.seh-footer-explore{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.seh-footer-explore a{color:#36261c;text-decoration:none;font-size:.88rem}
+.seh-footer-explore a:hover{color:#9b6b32;text-decoration:underline}
+.seh-footer-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.seh-footer-actions a{padding:7px 13px;border:1px solid rgba(94,67,48,.35);border-radius:999px;color:#493421;text-decoration:none;font-size:.8rem;font-weight:600;transition:background .2s ease,color .2s ease}
+.seh-footer-actions a:hover{background:#5e4330;color:#fffaf1}
+.seh-footer-bottom{max-width:1200px;margin:auto;padding-top:12px;border-top:1px solid rgba(94,67,48,.2);display:flex;justify-content:space-between;gap:12px;color:#745f4d;font-size:.72rem}
+@media(max-width:760px){.seh-footer-inner{grid-template-columns:1fr;gap:20px}.seh-footer-bottom{flex-direction:column}.seh-site-footer{padding:28px 5% 16px}}
 </style>
+<script>
+(function(){var y=document.getElementById("seh-footer-year");if(y)y.textContent=new Date().getFullYear();})();
+</script>
